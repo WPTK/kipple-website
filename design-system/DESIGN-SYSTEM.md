@@ -249,10 +249,10 @@ for reduced motion. No other animation.
 - `screenshots/`: four WebP files listed in the Screenshots component. Captured from a throwaway instance of the app
   by the app repo's `scripts/maintainers/site-shots.mjs` (run at every release that changes the UI, `docs/maintainers/RELEASING.md` step 12), after
   `KIPPLE_SEED_SET=site npm run seed`, which seeds Wikimedia Picture of the Day, Wikipedia Featured Article, NASA
-  Image of the Day, Go Blog and Hacker News in a folder named "Less noise". Last captured 2026-10-28 at app commit `v1.6.0` (`79c4719675fe63b7c452bd755d3af5a47524b33b`), straight from the seed with no extra folders, so the sidebar shows the single "Less noise" folder. Desktop: a 1440 x 900 viewport at 1.25x, giving 1800 x 1125 directly. Phone: 390 x 844
+  Image of the Day, Go Blog and Hacker News in a folder named "Less noise". Last captured 2026-12-05 at app commit `v1.8.1` (`a53fe0ed2f3bcd2ca820c120ba2fcf70d257c0ed`), straight from the seed with no extra folders, so the sidebar shows the single "Less noise" folder. Desktop: a 1440 x 900 viewport at 1.25x, giving 1800 x 1125 directly. Phone: 390 x 844
   at 1.5x, giving 585 x 1266. The list uses the device's default layout (Editorial). Light is the app's Paper scheme.
   Dark is the app following a dark system setting, which gives Midnight. Article shown: the Wikimedia Commons picture
-  of the day for October 28 (a 71-931M "Vityaz" tram at Tverskaya Zastava Square, Moscow). The WebP files are encoded by the browser
+  of the day for December 6 (a painted francolin in Bhigwan, Maharashtra, India). The WebP files are encoded by the browser
   at quality 0.85. `og.png` is re-rendered by the same script from `design-system/social-preview.html`.
 - The hero sample panel (unread count 420) is HTML and CSS, not a screenshot.
 - Favicon: `favicon.svg`, `favicon.ico` (16, 32 and 48 px), `apple-touch-icon.png` (180 x 180).
